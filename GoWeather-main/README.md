@@ -188,10 +188,6 @@ You can easily customize the application:
 
 This project is open source and available under the MIT License.
 
-## Author
-
-- **Darshan Loni** - [GitHub](https://github.com/DarshanLoni)
-
 ## Acknowledgments
 
 - OpenWeatherMap for providing the weather API
